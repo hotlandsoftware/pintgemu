@@ -1,0 +1,10 @@
+// Auto-generated from data/soundhw/*.xml - do not edit
+    { "2a03", "Ricoh 2A03 APU → SDL audio [working]", "nes, famicom" },
+    { "2a03,output=midi", "Ricoh 2A03 APU → MIDI output [imperfect]", "nes, famicom" },
+    { "ac97", "Intel 82801AA-compatible AC'97 PCI [preliminary]", "all" },
+    { "ay8910", "General Instrument AY-3-8910 PSG (stub, no synthesis yet) [skeleton]", "5clown" },
+    { "cs4281", "Cirrus Logic CS4281 PCI [preliminary]", "all" },
+    { "msm6295", "OKI MSM6295 ADPCM [working]", "5clown" },
+    { "none", "Disable sound output [working]", "all" },
+    { "pcspk", "Primitive 1-bit speaker [working]", "vip, studio2, pecom32, destroyer, 7mezzo" },
+    { "tia", "Atari TIA two-channel sound [working]", "atari2600, atari2600pal, atari2600secam" },
